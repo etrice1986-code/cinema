@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!--CDN BOOSTRAP-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--ICONS BOOSTRAP-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!--STYLE CSS-->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body >     
+      
+      <!--Navbar-->
+   <nav class="navbar navbar-expand-lg bg-dark position-fixed top-o w-100">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">Blog Cinema</a>
+    <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon "></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto text-white">
+        <li class="nav-item  " >
+          <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">chi siamo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">contatti</a>
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!--Header-->
+<header class="container-fluid">
+    <div class="row vh-100 justify-content-center align-items-center">
+        <div class="col-12">
+            <h1 class="text-white text-center">Blog Cinema</h1>
+        </div>
+    </div>
+
+</header>
+
+<!--Section card-->
+<section class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 text-white text-center my-5">
+            <h2>tutti gli articoli</h2>
+        </div>
+        <div class="col-12 col-md-3 d-flex justify-content-center ">
+            <div class="card bg-dark text-white" style="width: 18rem;">
+                <a href="https://www.rottentomatoes.com/">
+                    
+                    <img src="./media/film1.png" class="card-img-top" alt="imagine film 1">
+                </a>
+  <div class="card-body">
+    <h5 class="card-title">one battle after another</h5>
+    <p class="card-text">One Battle After Another is a 2025 American dark comedy action-thriller film produced, written, and directed by Paul Thomas Anderson.</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+  </div>
+</div>
+
+        </div>
+
+         <div class="col-12 col-md-3 d-flex justify-content-center">
+            <div class="card bg-dark text-white" style="width: 18rem;">
+                <a href="https://www.rottentomatoes.com/">
+
+                    <img src="./media/film2.png" class="card-img-top" alt="imagine film 2">
+                </a>
+  <div class="card-body">
+    <h5 class="card-title ">Catherine O'Hara
+                           </h5>
+    <p class="card-text">Many will have first spotted the actress Catherine O'Hara when she played Kevin's forgetful mother in the 1990 film Home Alone</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+  </div>
+</div>
+
+        </div>
+         <div class="col-12 col-md-3 d-flex justify-content-center">
+            <div class="card bg-dark text-white" style="width: 18rem;">
+                <a href="https://www.rottentomatoes.com/">
+
+                    <img src="./media/film3.png" class="card-img-top" alt="imagine film 3">
+                </a>
+  <div class="card-body">
+    <h5 class="card-title">king of the crop</h5>
+    <p class="card-text">"Send Help" is currently a major talking point in pop culture, specifically referring to the 2026 survival horror film directed by Sam Raimi.</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+  </div>
+</div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!--Section Form-->
+<section class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 text-white text-center my-5">
+            <h2>Lavora con noi</h2>
+        </div>
+        <div class="col-12 col-md-4">
+            <form class="bg-secondary rounded-4 p-5">
+  <div class="mb-3 text-white">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3 text-white">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check text-white">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="button" class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Invia
+</button>
+</form>
+        </div>
+    </div>
+</section>
+
+<!--Footer-->
+<footer class="container-fluid">
+    <div class="row text-white justify-content-around footer-custom bg-secondary mt-5 align-items-center">
+        <div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+            <p>la piattaforma ideale per guardare i vostri film preferiti.  action-thriller commedia,serie tv, musicale e documentario </p>
+            
+        </div>
+        <div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+            <ul>
+                <li>P.IVA: 65789549127</li>
+                <li>Tel  : 3282889143</li>
+                <li>Via delle feste, 82</li>
+            </ul>
+        </div>
+        <div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+            <ul>
+                <li>link facebook <i class="bi bi-facebook"></i></li>
+                <li>link instagram <i class="bi bi-instagram"></i></li>
+                <li>link twitter <i class="bi bi-twitter"></i></li>
+            </ul>
+        </div>
+    </div>
+
+</footer>
+
+
+
+<!--modale-->
+
+<!-- Button trigger modal -->
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">grazie per averci contattato</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+            
+        </button>
+      </div>
+      <div class="modal-body">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--JS di BOOSTRAP-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
